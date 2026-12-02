@@ -1,4 +1,4 @@
-package com.joysistvi.day2.discussion; // package
+package com.joysistvi.s02.discussion; // package
 
 public class SampleCode { // class
 
