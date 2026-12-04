@@ -1,4 +1,4 @@
-package com.joysistvi.s04.discussion;
+package com.joysistvi.s04;
 
 public class RelationalOperator {
 
