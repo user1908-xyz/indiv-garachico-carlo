@@ -4,15 +4,15 @@ public class DataType_Activity {
 
     public static void main(String[] args) {
 
-        String name = "Juan Dela Cruz";
-        char section = 'A';
+        boolean isFun = true;
         byte age = 20;
         short yearLevel = 2;
         int enrollment = 1500;
         long population = 8000000000L;
         float bodyTemp = 36.6F;
         double pi = 3.14159265359;
-        boolean isFun = true;
+        char section = 'A';
+        String name = "Juan Dela Cruz";
 
         System.out.println("==========================================");
         System.out.println("       JAVA DATA TYPES ACTIVITY");
