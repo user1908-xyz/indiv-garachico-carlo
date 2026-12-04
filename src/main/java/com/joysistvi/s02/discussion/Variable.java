@@ -1,6 +1,4 @@
-package com.joysistvi.s03.discussion;
-
-import java.net.SocketOption;
+package com.joysistvi.s02.discussion;
 
 public class Variable {
 
