@@ -4,6 +4,6 @@ public class GradesGenerator {
 
     public static void main(String[] args) {
 
-        
+
     }
 }
