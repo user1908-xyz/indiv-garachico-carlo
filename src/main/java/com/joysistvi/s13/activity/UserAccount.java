@@ -2,7 +2,7 @@ package com.joysistvi.s13.activity;
 
 import java.util.Scanner;
 
-public class Main {
+public class UserAccount {
 
     public static void main(String[] args) {
 
