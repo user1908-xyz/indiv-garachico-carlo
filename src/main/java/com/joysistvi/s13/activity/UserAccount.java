@@ -1,40 +1,85 @@
 package com.joysistvi.s13.activity;
 
-import java.util.Scanner;
-
 public class UserAccount {
 
-    public static void main(String[] args) {
+    private String firstName;
+    private String middleName;
+    private String lastName;
+    private String address;
+    private String email;
+    private String password;
 
-        Scanner scanner = new Scanner(System.in);
+    public UserAccount(String firstName, String middleName, String lastName,
+                       String address, String email, String password) {
+        this.setFirstName(firstName);
+        this.setMiddleName(middleName);
+        this.setLastName(lastName);
+        this.setAddress(address);
+        this.setEmail(email);
+        this.setPassword(password);
+    }
 
-        System.out.println("*** User Registration ***");
-        System.out.println("Please enter the details below:");
-        System.out.println();
+    public String getFirstName() {
+        return firstName;
+    }
 
-        System.out.print("Enter first name: ");
-        String firstName = scanner.nextLine();
+    public void setFirstName(String firstName) {
+        this.firstName = firstName;
+    }
 
-        System.out.print("Enter middle name: ");
-        String middleName = scanner.nextLine();
+    public String getMiddleName() {
+        return middleName;
+    }
 
-        System.out.print("Enter last name: ");
-        String lastName = scanner.nextLine();
+    public void setMiddleName(String middleName) {
+        this.middleName = middleName;
+    }
 
-        System.out.print("Enter address: ");
-        String address = scanner.nextLine();
+    public String getLastName() {
+        return lastName;
+    }
 
-        System.out.print("Enter email: ");
-        String email = scanner.nextLine();
+    public void setLastName(String lastName) {
+        this.lastName = lastName;
+    }
 
-        System.out.print("Enter password: ");
-        String password = scanner.nextLine();
+    public String getAddress() {
+        return address;
+    }
 
-        UserAccount account = new UserAccount(firstName, middleName, lastName, address, email, password);
+    public void setAddress(String address) {
+        this.address = address;
+    }
 
-        System.out.println();
-        System.out.println(account);
+    public String getEmail() {
+        return email;
+    }
 
-        scanner.close();
+    public void setEmail(String email) {
+        if (email != null && email.contains("@")) {
+            this.email = email;
+        } else {
+            System.out.println("Invalid email format.");
+        }
+    }
+
+    public String getPassword() {
+        return password;
+    }
+
+    public void setPassword(String password) {
+        if (password != null && password.length() > 8) {
+            this.password = password;
+        } else {
+            System.out.println("Password must be longer than 8 characters.");
+        }
+    }
+
+    @Override
+    public String toString() {
+        return "=== Account Details ===\n"
+                + "Full Name: " + firstName + " " + middleName + " " + lastName + "\n"
+                + "Email: " + email + "\n"
+                + "Address: " + address;
     }
 }
