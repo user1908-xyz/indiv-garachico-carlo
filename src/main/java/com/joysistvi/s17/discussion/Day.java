@@ -1,4 +1,4 @@
-package com.joysistvi.s16.discussion;
+package com.joysistvi.s17.discussion;
 
     public enum Day {
 
