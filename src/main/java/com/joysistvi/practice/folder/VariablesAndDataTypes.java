@@ -3,8 +3,9 @@ package com.joysistvi.practice.folder;
 public class VariablesAndDataTypes {
 
     public static void main(String[] args) {
-        /* // data types
-      // " data type identifier = value; "
+
+        /* data types
+      " data type identifier = value; "
       char section = 'A';
       String name = "David";
       boolean isTall = true;

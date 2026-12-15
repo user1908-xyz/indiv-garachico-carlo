@@ -25,14 +25,14 @@ public class UserInputAndArithmeticOperators {
             nextLong()              nextFloat()
          */
 
-        /* int x;
+        int x;
 
         Scanner scan = new Scanner(System.in);
 
         System.out.println("Enter number: ");
         x = scan.nextInt();
 
-        System.out.print("You are number " + x); */
+        System.out.print("You are number " + x);
 
 
 
