@@ -1,7 +1,7 @@
 package com.joysistvi.s14.discussion;
 
 // Parent / Super Class
-public class Animal {
+/* public class Animal {
 
     private String name;
     private int ageInMonths;
@@ -40,4 +40,4 @@ public class Animal {
         return "Name: " + name + '\n' +
                 "Age In Months: " + ageInMonths;
     }
-}
+} */

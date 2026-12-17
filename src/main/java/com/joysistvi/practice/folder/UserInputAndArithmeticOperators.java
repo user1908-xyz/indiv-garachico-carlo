@@ -25,14 +25,24 @@ public class UserInputAndArithmeticOperators {
             nextLong()              nextFloat()
          */
 
-        int x;
+//        int x;
+//
+//        Scanner scan = new Scanner(System.in);
+//
+//        System.out.println("Enter number: ");
+//        x = scan.nextInt();
+//
+//        System.out.print("You are number " + x);
 
-        Scanner scan = new Scanner(System.in);
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("Enter your age: ");
+        int age = scanner.nextInt();
 
-        System.out.println("Enter number: ");
-        x = scan.nextInt();
-
-        System.out.print("You are number " + x);
+        if (age >= 18){
+            System.out.println("You have access");
+        } else {
+            System.out.println("You can't enter the premises");
+        }
 
 
 
